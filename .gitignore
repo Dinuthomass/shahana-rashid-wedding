@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+.DS_Store
+*.local
+.env*.local
+
+# Guest wishes "database" file — local data, not source code.
+# Keeping the folder (via .gitkeep) but not the generated data file.
+data/wishes.json
