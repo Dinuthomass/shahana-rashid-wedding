@@ -46,30 +46,30 @@ export default function EventsSection() {
               <div className="flex items-start gap-3">
                 <Calendar className={rowIcon} strokeWidth={1.5} />
                 <div>
-                  <p className="text-[10px] font-medium uppercase tracking-[0.3em] text-gold-soft">
+                  <p className="text-[14px] font-medium uppercase tracking-[0.3em] text-gold-soft">
                     Date
                   </p>
-                  <p className="mt-1 text-sm text-ivory/90 sm:text-base">{event.date}</p>
+                  <p className="mt-1 text-[12px] text-ivory/90 sm:text-base">{event.date}</p>
                 </div>
               </div>
 
               <div className="flex items-start gap-3">
                 <Clock className={rowIcon} strokeWidth={1.5} />
                 <div>
-                  <p className="text-[10px] font-medium uppercase tracking-[0.3em] text-gold-soft">
+                  <p className="text-[14px] font-medium uppercase tracking-[0.3em] text-gold-soft">
                     Time
                   </p>
-                  <p className="mt-1 text-sm text-ivory/90 sm:text-base">{event.time}</p>
+                  <p className="mt-1 text-[12px] text-ivory/90 sm:text-base">{event.time}</p>
                 </div>
               </div>
 
               <div className="flex items-start gap-3">
                 <MapPin className={rowIcon} strokeWidth={1.5} />
                 <div>
-                  <p className="text-[10px] font-medium uppercase tracking-[0.3em] text-gold-soft">
+                  <p className="text-[14px] font-medium uppercase tracking-[0.3em] text-gold-soft">
                     Venue
                   </p>
-                  <p className="mt-1 text-sm text-ivory/90 sm:text-base">{event.venue}</p>
+                  <p className="mt-1 text-[12px] text-ivory/90 sm:text-base">{event.venue}</p>
                   <p className="text-xs italic text-gold-soft/80">{event.city}</p>
                 </div>
               </div>
