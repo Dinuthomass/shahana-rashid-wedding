@@ -3,9 +3,9 @@ import WishingWell from "./WishingWell";
 
 export default function FooterSection() {
   return (
-    <footer className="relative pb-24 pt-14 text-center sm:pb-32 sm:pt-20">
+    <footer className="relative pb-24 pt-4 text-center sm:pb-32 sm:pt-20">
       <GuestWishes />
-      <WishingWell />
+      {/* <WishingWell /> */}
 
       <div className="px-4">
         <h2 className="font-script text-4xl text-gold-bright text-glow sm:text-5xl">

@@ -2,8 +2,13 @@
 @tailwind components;
 @tailwind utilities;
 
+/* NOTE: scroll-behavior is intentionally NOT set to "smooth" here.
+   The invitation drives its own gentle auto-scroll frame-by-frame
+   (see AppShell.tsx), and CSS smooth-scrolling fights that rAF loop —
+   every scrollBy() call queues its own smooth-scroll animation, which
+   stacks up and makes the page appear to stall after a second or two. */
 html {
-  scroll-behavior: smooth;
+  scroll-behavior: auto;
 }
 
 body {

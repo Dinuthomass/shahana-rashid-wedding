@@ -2,26 +2,26 @@ import { MapPin } from "lucide-react";
 import OrnateCard from "./OrnateCard";
 import SectionHeading from "./SectionHeading";
 
-// Replace with the venue's real place query / coordinates.
-const VENUE_QUERY = "Mass Community Hall, Keerthilam, Kozhikode, Kerala";
+// Used only for the embedded map preview (the "Open Google Maps" button below
+// links straight to the real venue pin).
+const VENUE_QUERY = "Thrikkavu, Ponnani, Kerala";
 const GOOGLE_MAPS_EMBED_SRC = `https://www.google.com/maps?q=${encodeURIComponent(
   VENUE_QUERY
 )}&output=embed`;
-const GOOGLE_MAPS_LINK = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-  VENUE_QUERY
-)}`;
+// Real venue pin shared by the family.
+const GOOGLE_MAPS_LINK = "https://maps.app.goo.gl/ATvBbKrc9ZpaQVye8?g_st=iw";
 
 export default function VenueSection() {
   return (
-    <section className="relative px-4 py-14 sm:py-20">
+    <section className="relative px-4 pt-14 pb-2 sm:py-20">
       <SectionHeading eyebrow="Find Your Way" title="The Venue" />
 
       <div className="mx-auto max-w-2xl">
-        <OrnateCard className="text-center">
+        <OrnateCard bordered={false} className="text-center">
           <h3 className="font-serif text-2xl font-semibold text-gold-bright sm:text-3xl">
             Mass Auditorium
           </h3>
-          <p className="mt-2 text-sm text-ivory/80">Kozhikode, Kerala</p>
+          <p className="mt-2 text-sm text-ivory/80">Thrikkavu, Ponnani</p>
           <p className="text-xs italic text-gold-soft/80">
             Malappuram District, Kerala, India
           </p>

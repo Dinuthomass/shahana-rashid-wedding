@@ -47,7 +47,7 @@ export default function CountdownSection() {
   ];
 
   return (
-    <section className="relative px-4 py-14 sm:py-20">
+    <section className="relative px-4 py-8 sm:py-20">
       <SectionHeading eyebrow='Until We Say "Qubool"' title="Counting Down" />
 
       <div className="mx-auto flex max-w-md flex-wrap justify-center gap-3 sm:max-w-xl sm:gap-4">

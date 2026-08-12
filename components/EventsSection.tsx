@@ -16,14 +16,14 @@ const events: WeddingEvent[] = [
     date: "Saturday, 5th September 2026",
     time: "6:00 PM",
     venue: "Mass Auditorium",
-    city: "Kozhikode, Kerala",
+    city: "Thrikkavu, Ponnani",
   },
   {
     title: "Marriage Function",
     date: "Sunday, 6th September 2026",
     time: "10:00 AM",
     venue: "Mass Auditorium",
-    city: "Kozhikode, Kerala",
+    city: "Thrikkavu, Ponnani",
   },
 ];
 
@@ -31,18 +31,18 @@ const rowIcon = "h-4 w-4 shrink-0 text-gold";
 
 export default function EventsSection() {
   return (
-    <section className="relative px-4 py-14 sm:py-20">
+    <section className="relative px-4 py-8 sm:py-20">
       <SectionHeading eyebrow="Join Us On Our Special Day" title="Marriage Functions" />
 
       <div className="mx-auto grid max-w-3xl grid-cols-1 gap-6 sm:grid-cols-2 sm:gap-8">
         {events.map((event) => (
-          <OrnateCard key={event.title}>
-            <h3 className="font-script text-3xl text-gold-bright sm:text-4xl">
+          <OrnateCard key={event.title} bordered={false}>
+            <h3 className="text-center font-script text-3xl text-gold-bright sm:text-4xl">
               {event.title}
             </h3>
             <div className="gold-divider my-5" />
 
-            <div className="space-y-4">
+            <div className="mx-auto w-fit space-y-4">
               <div className="flex items-start gap-3">
                 <Calendar className={rowIcon} strokeWidth={1.5} />
                 <div>
