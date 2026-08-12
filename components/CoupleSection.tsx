@@ -17,7 +17,7 @@ const couple: FamilyMember[] = [
     name: "Shahana",
     relation: "Daughter of",
     parents: "Mr. Abdul Latheef & Mrs. Houlath Latheef",
-    address: "Shahana Manzil, P.O. Ponnani",
+    address: "Shahana Manzil, P.O. Ponnani, Malappuram Dt.",
     phone: "8086848380",
     location: "Malappuram, Kerala, India",
   },
@@ -38,7 +38,7 @@ export default function CoupleSection() {
 
       <div className="mx-auto grid max-w-3xl grid-cols-1 gap-6 sm:grid-cols-2 sm:gap-8">
         {couple.map((member) => (
-          <OrnateCard key={member.role} bordered={false} className="text-center">
+          <OrnateCard key={member.role} bordered={true} className="text-center">
             <p className="text-[11px] font-medium uppercase tracking-[0.35em] text-gold-soft">
               {member.role}
             </p>
@@ -57,9 +57,9 @@ export default function CoupleSection() {
                 Ph: {member.phone}
               </p>
             )} */}
-            <p className="mt-4 text-xs italic tracking-wide text-gold-soft/80">
+            {/* <p className="mt-4 text-xs italic tracking-wide text-gold-soft/80">
               {member.location}
-            </p>
+            </p> */}
           </OrnateCard>
         ))}
       </div>

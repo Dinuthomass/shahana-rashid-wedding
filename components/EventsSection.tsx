@@ -36,7 +36,7 @@ export default function EventsSection() {
 
       <div className="mx-auto grid max-w-3xl grid-cols-1 gap-6 sm:grid-cols-2 sm:gap-8">
         {events.map((event) => (
-          <OrnateCard key={event.title} bordered={false}>
+          <OrnateCard key={event.title} bordered={true}>
             <h3 className="text-center font-script text-3xl text-gold-bright sm:text-4xl">
               {event.title}
             </h3>

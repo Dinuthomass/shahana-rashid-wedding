@@ -17,7 +17,7 @@ export default function VenueSection() {
       <SectionHeading eyebrow="Find Your Way" title="The Venue" />
 
       <div className="mx-auto max-w-2xl">
-        <OrnateCard bordered={false} className="text-center">
+        <OrnateCard bordered={true} className="text-center">
           <h3 className="font-serif text-2xl font-semibold text-gold-bright sm:text-3xl">
             Mass Auditorium
           </h3>
